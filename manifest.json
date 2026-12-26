@@ -1,10 +1,11 @@
 {
-    "display_name": "API Credits Indicator",
+    "display_name": "OpenRouter Credits Indicator",
     "loading_order": 100,
     "requires": [],
     "optional": [],
     "js": "index.js",
-    "author": "Modified for SillyTavern",
-    "version": "2.0.0",
-    "homePage": ""
+    "author": "Community",
+    "version": "1.0.0",
+    "homePage": "https://github.com/sheep-ming/st-openrouter
+-credits"
 }
